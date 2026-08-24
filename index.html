@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>QuoteHQ Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="dashboard-layout">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" id="sidebar">
+        <!-- LOGO -->
+        <div class="logo">
+          <span class="logo-icon">Q</span>
+          <span>QuoteHQ</span>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="sidebar-nav" aria-label="Main navigation">
+          <a href="#dashboard" class="nav-link active">
+            <span class="nav-icon">⌂</span>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="#projects" class="nav-link">
+            <span class="nav-icon">▣</span>
+            <span>Projects</span>
+          </a>
+
+          <a href="#quotes" class="nav-link">
+            <span class="nav-icon">$</span>
+            <span>Quotes</span>
+          </a>
+
+          <a href="#compare" class="nav-link">
+            <span class="nav-icon">⇄</span>
+            <span>Compare</span>
+          </a>
+
+          <a href="#suppliers" class="nav-link">
+            <span class="nav-icon">♙</span>
+            <span>Suppliers</span>
+          </a>
+
+          <a href="#settings" class="nav-link">
+            <span class="nav-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <!-- SIDEBAR PROFILE -->
+        <div class="sidebar-profile">
+          <div class="profile-avatar">JD</div>
+
+          <div class="profile-text">
+            <strong>John Doe</strong>
+            <small>Knight Constructions</small>
+          </div>
+        </div>
+      </aside>
+
+      <!-- HEADER -->
+      <header class="top-header">
+        <div class="header-left">
+          <!-- MOBILE MENU BUTTON -->
+          <button
+            class="menu-button"
+            id="menu-button"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+
+          <!-- SEARCH -->
+          <label class="search-box">
+            <span class="search-icon">⌕</span>
+
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search projects or quotes"
+            />
+          </label>
+
+          <!-- HEADER PROFILE -->
+          <div class="header-profile">
+            <div class="header-profile-text">
+              <strong>John Doe</strong>
+              <small>Estimator</small>
+            </div>
+
+            <div class="header-avatar">JD</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content" id="dashboard">
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+          <div>
+            <p class="eyebrow">Dashboard</p>
+
+            <h1>Welcome back, John</h1>
+
+            <p>Here’s an overview of your current quoting activity.</p>
+          </div>
+
+          <button class="primary-button" id="add-quote-button" type="button">
+            + Add quote
+          </button>
+        </section>
+
+        <!-- STATISTIC CARDS -->
+        <section class="stats-grid" aria-label="Quote summary">
+          <article class="stat-card">
+            <div class="stat-icon blue">▣</div>
+
+            <div class="stat-content">
+              <p>Active projects</p>
+              <strong>6</strong>
+              <small>2 updated today</small>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-icon cyan">$</div>
+
+            <div class="stat-content">
+              <p>Quotes saved</p>
+              <strong>24</strong>
+              <small>Across 8 trades</small>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-icon purple">♙</div>
+
+            <div class="stat-content">
+              <p>Suppliers</p>
+              <strong>18</strong>
+              <small>4 preferred</small>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-icon orange">✓</div>
+
+            <div class="stat-content">
+              <p>Awaiting selection</p>
+              <strong>3</strong>
+              <small>Ready to compare</small>
+            </div>
+          </article>
+        </section>
+
+        <!-- DASHBOARD CONTENT GRID -->
+        <section class="content-grid">
+          <!-- RECENT PROJECTS -->
+          <section class="panel projects-panel" id="projects">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Portfolio</p>
+                <h2>Recent projects</h2>
+              </div>
+
+              <button class="text-button" type="button">View all</button>
+            </div>
+
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Project</th>
+                    <th>Status</th>
+                    <th>Trades</th>
+                    <th>Updated</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr data-search="harbour view apartments waterproofing">
+                    <td>
+                      <strong> Harbour View Apartments </strong>
+
+                      <small> Waterproofing package </small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> Active </span>
+                    </td>
+
+                    <td>6 trades</td>
+                    <td>14 May</td>
+
+                    <td>
+                      <button class="open-button" type="button">Open</button>
+                    </td>
+                  </tr>
+
+                  <tr data-search="westfield office upgrade commercial fitout">
+                    <td>
+                      <strong> Westfield Office Upgrade </strong>
+
+                      <small> Commercial fitout </small>
+                    </td>
+
+                    <td>
+                      <span class="status active-status"> Active </span>
+                    </td>
+
+                    <td>4 trades</td>
+                    <td>10 May</td>
+
+                    <td>
+                      <button class="open-button" type="button">Open</button>
+                    </td>
+                  </tr>
+
+                  <tr data-search="bondi apartment repairs remedial works">
+                    <td>
+                      <strong> Bondi Apartment Repairs </strong>
+
+                      <small> Remedial works </small>
+                    </td>
+
+                    <td>
+                      <span class="status review-status"> Review </span>
+                    </td>
+
+                    <td>3 trades</td>
+                    <td>28 April</td>
+
+                    <td>
+                      <button class="open-button" type="button">Open</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- RECENT QUOTES -->
+          <aside class="panel quotes-panel" id="quotes">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Latest</p>
+                <h2>Recent quotes</h2>
+              </div>
+            </div>
+
+            <div class="quote-list">
+              <article
+                class="quote"
+                data-search="abc waterproofing harbour view"
+              >
+                <div>
+                  <strong> ABC Waterproofing </strong>
+
+                  <small> Harbour View · Waterproofing </small>
+                </div>
+
+                <span>$48,900</span>
+              </article>
+
+              <article class="quote" data-search="pro membranes harbour view">
+                <div>
+                  <strong> Pro Membranes </strong>
+
+                  <small> Harbour View · Waterproofing </small>
+                </div>
+
+                <span>$42,500</span>
+              </article>
+
+              <article
+                class="quote"
+                data-search="city scaffold westfield office"
+              >
+                <div>
+                  <strong> City Scaffold </strong>
+
+                  <small> Westfield · Scaffolding </small>
+                </div>
+
+                <span>$36,800</span>
+              </article>
+            </div>
+
+            <button class="secondary-button" type="button">
+              Compare quotes
+            </button>
+          </aside>
+
+          <!-- COMPARE SECTION -->
+          <section class="panel compare-panel" id="compare">
+            <div>
+              <p class="eyebrow">Action needed</p>
+
+              <h2>Three quote packages are ready to compare</h2>
+
+              <p>
+                Review pricing, exclusions and programmes before selecting a
+                preferred supplier.
+              </p>
+            </div>
+
+            <button class="primary-button" type="button">
+              Start comparing →
+            </button>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <!-- JAVASCRIPT MESSAGE -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
